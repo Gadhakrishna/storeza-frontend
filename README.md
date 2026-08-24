@@ -1,16 +1,97 @@
-# React + Vite
+# Product & Order Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Product & Order Management dashboard built using React.js.  
+The application allows users to manage products, view product details, manage orders, and monitor store performance through a dashboard.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Dashboard
+- Total products count
+- Total orders count
+- Total revenue
+- Out-of-stock product count
+- Top 5 products based on rating
+- Monthly revenue pie chart
+- Navigation to the Products page
 
-## React Compiler
+### Products
+- View all products
+- Search products by name
+- Filter products by category
+- Filter products by stock availability
+- Sort products by price
+  - Low to High
+  - High to Low
+- Pagination
+- View product details
+- Add new products
+- Edit existing products
+- Delete products
+- Delete confirmation
+- Toast notifications for add, update and delete operations
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Product Details
+- Product image
+- Product name
+- Category
+- Price
+- Stock
+- Rating
+- Description
+- Edit product navigation
+- Back to Products navigation
 
-## Expanding the ESLint configuration
+### Orders
+- View all orders
+- Total order amount
+- Filter orders by status
+- Display customer details
+- Display product details
+- Display order amount
+- Display order status
+- Display order date
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- React.js
+- JavaScript
+- React Router DOM
+- Bootstrap
+- Chart.js
+- React Chart.js 2
+- React Icons
+- React Toastify
+- Axios
+- JSON Server
+- Vite
+
+## Project Structure
+
+```text
+src/
+├── api/
+│   ├── apiService.js
+│   └── axiosInstance.js
+│
+├── components/
+│   ├── Footer.jsx
+│   ├── Navbar.jsx
+│   ├── ProductForm.jsx
+│   ├── ProductTable.jsx
+│   └── SearchBar.jsx
+│
+├── pages/
+│   ├── AddProducts.jsx
+│   ├── Dashboard.jsx
+│   ├── EditProducts.jsx
+│   ├── Orders.jsx
+│   ├── ProductDetails.jsx
+│   └── Products.jsx
+│
+├── services/
+│   └── allAPI.js
+│
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
